@@ -1,0 +1,2 @@
+# Simple Wireframe of the Recipe Page
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C2623e73f9426438a884c305a44ae8aac/projects/M86268dba540490195f0883c5780eeed51624997218666/pages/03d7e96d536a426c82222da47086d4ec/image/03d7e96d536a426c82222da47086d4ec.png?1624997970550)
