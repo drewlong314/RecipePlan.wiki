@@ -1,4 +1,8 @@
-# MVPs
+## User Authentication
+* Users can create an account
+* Users can only create recipes if they are logged in
+* Users can use a demo login to test the site.
+
 ## Recipes
 * Users can create, update and delete recipes.
 * Users can save recipes to a personal recipe book.
