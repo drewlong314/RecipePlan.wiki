@@ -8,6 +8,10 @@
 * Users can save recipes to a personal recipe book.
 * Users can set Categories on their recipes to help find them later.
 
+## Ingredients
+* Users can create ingredients to add to recipes.
+* Users can select the quantity and measurement of each ingredient added.
+
 ## Meal Plan
 * Users can create meal plans with their saved recipes.
 * Users can edit and delete current meal plans.
